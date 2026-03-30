@@ -1,0 +1,57 @@
+Metadata-Version: 2.4
+Name: facebook-fingerprint-generator
+Version: 1.0.0
+Summary: Advanced Facebook device fingerprint generator with realistic profiles
+Home-page: https://github.com/haider/facebook-fingerprint-generator
+Author: Haider
+Author-email: 
+Project-URL: Bug Reports, https://github.com/haider/facebook-fingerprint-generator/issues
+Project-URL: Source, https://github.com/haider/facebook-fingerprint-generator
+Project-URL: Telegram, https://t.me/is71s
+Keywords: facebook,fingerprint,user-agent,device-id,android,realistic
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Classifier: Development Status :: 4 - Beta
+Classifier: Intended Audience :: Developers
+Classifier: Topic :: Software Development :: Libraries :: Python Modules
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Dynamic: author
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: home-page
+Dynamic: keywords
+Dynamic: license-file
+Dynamic: project-url
+Dynamic: requires-python
+Dynamic: summary
+
+# Facebook Fingerprint Generator
+
+Advanced Facebook device fingerprint generator with realistic, consistent profiles.
+
+## Features
+
+- 🎯 **Realistic Device Profiles** - Each device has fixed specifications
+- 🌍 **Region Support** - Language, carrier, and timezone per region
+- 🔐 **Valid Identifiers** - IMEI with Luhn algorithm, Android ID, Device ID
+- 📱 **Facebook User Agent** - Realistic UA with optional fields
+- 🔄 **Natural Noise** - Simulates real device behavior
+- ✅ **Consistent Fingerprints** - All values are interconnected
+
+## Developer
+
+- **Name**: Haider
+- **Telegram**: [@is71s](https://t.me/is71s)
+
+## Installation
+
+```bash
+pip install facebook-fingerprint-generator
