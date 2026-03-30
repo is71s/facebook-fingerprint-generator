@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "facebook-fingerprint-generator"
+version = "1.0.0"
+description = "Advanced Facebook device fingerprint generator with realistic profiles"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+    {name = "Haider", email = ""},
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/haider/facebook-fingerprint-generator"
+"Bug Reports" = "https://github.com/haider/facebook-fingerprint-generator/issues"
+"Telegram" = "https://t.me/is71s"
+
+[tool.setuptools.packages.find]
+include = ["facebook_fingerprint_generator*"]
